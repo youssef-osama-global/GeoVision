@@ -52,7 +52,7 @@ function App() {
 
   return (
     <>
-      <h1>TRIANGULATION</h1>
+      <h1>GeoVision</h1>
       <section id="center">
         <div className="first-pos">
           <h2>Point 1</h2>
