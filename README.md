@@ -1,12 +1,12 @@
 # The logic
 
-const rad1 = (-angle1) * (Math.PI / 180);
-const rad2 = (-angle2) * (Math.PI / 180);
+const rad1 = (angle1) * (Math.PI / 180);
+const rad2 = (angle2) * (Math.PI / 180);
 
 const m1 = Math.tan(rad1);
 const m2 = Math.tan(rad2);
 
-// checking if the lines are parrallel
+// checking if the lines are parrallelh
 if (Math.abs(m1 - m2) < 0.0001) {
     alert("The 2 lines are parrallel"); /* the lines are parrallel */
     return null;

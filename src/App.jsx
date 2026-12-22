@@ -7,8 +7,8 @@ function App() {
 
   function locateCrossPoint(x1, y1, angle1, x2, y2, angle2) {
 
-    const rad1 = (-angle1) * (Math.PI / 180);
-    const rad2 = (-angle2) * (Math.PI / 180);
+    const rad1 = (angle1) * (Math.PI / 180);
+    const rad2 = (angle2) * (Math.PI / 180);
 
     const m1 = Math.tan(rad1);
     const m2 = Math.tan(rad2);
